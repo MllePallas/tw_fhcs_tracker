@@ -208,5 +208,59 @@
         "代子公司合作金庫商業銀行補充公告發行115年度第5期\r\n無擔保一般順位金融債券新臺幣壹拾億元整。"
       ]
     }
-  ]
+  ],
+  "market_summary": {
+    "period": "115/11",
+    "generated_at": "2026-12-08T23:44:52.807408",
+    "items": {
+      "usdtwd": {
+        "value": 32.9871,
+        "date": "2026-11-30",
+        "prev_value": 32.5669,
+        "prev_date": "2026-10-30",
+        "pct_change": 1.29,
+        "source": "Yahoo Finance (TWD=X)"
+      },
+      "taiex": {
+        "value": 41119.55,
+        "date": "2026-11-30",
+        "prev_value": 45211.83,
+        "prev_date": "2026-10-30",
+        "pct_change": -9.05,
+        "source": "Yahoo Finance (^TWII)"
+      },
+      "taiex_turnover": {
+        "value_yi": 9672.6,
+        "trading_days": 21,
+        "prev_value_yi": 9730.3,
+        "prev_trading_days": 19,
+        "pct_change": -0.59,
+        "source": "TWSE FMTQIK"
+      },
+      "spx": {
+        "value": 7344.73,
+        "date": "2026-11-30",
+        "prev_value": 7580.07,
+        "prev_date": "2026-10-30",
+        "pct_change": -3.1,
+        "source": "Yahoo Finance (^GSPC)"
+      },
+      "us10y": {
+        "value_pct": 4.923,
+        "date": "2026-11-30",
+        "prev_value_pct": 4.929,
+        "prev_date": "2026-10-30",
+        "bps_change": -1,
+        "source": "Yahoo Finance (^TNX)"
+      },
+      "tlt": {
+        "value": 81.51,
+        "date": "2026-11-30",
+        "prev_value": 81.84,
+        "prev_date": "2026-10-30",
+        "pct_change": -0.4,
+        "source": "Yahoo Finance (TLT) — 壽險FVTPL境外債券ETF代理指標"
+      }
+    }
+  }
 }
