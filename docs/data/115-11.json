@@ -1,0 +1,212 @@
+{
+  "_meta": {
+    "dataset": "台灣金控月自結獲利追蹤",
+    "author": "Mandy Chao",
+    "repository": "https://github.com/MllePallas/tw_fhcs_tracker",
+    "site": "https://mllepallas.github.io/tw_fhcs_tracker/",
+    "data_license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/deed.zh-hant",
+    "attribution": "使用本資料須標示來源：台灣金控月自結獲利追蹤（Mandy Chao），https://github.com/MllePallas/tw_fhcs_tracker，CC BY 4.0",
+    "raw_source": "原始數據：公開資訊觀測站（MOPS）各金控月自結損益公告；市場概況：Yahoo Finance、TWSE"
+  },
+  "report_period": "115/11",
+  "last_updated": "2026-12-08T07:18:57.276343",
+  "success_count": 1,
+  "fail_count": 12,
+  "companies": [
+    {
+      "code": "2880",
+      "name": "華南金",
+      "error": "no_match",
+      "error_msg": "115/11 月自結損益尚未公告",
+      "available_titles": [
+        "代子公司華南永昌綜合證券股份有限公司公告其子公司華南\r\n永昌證券控股有限公司清算完結",
+        "代子公司華南永昌證券控股有限公司公告董事解任",
+        "代子公司華南商業銀行公告授信資產之轉讓"
+      ]
+    },
+    {
+      "code": "2881",
+      "name": "富邦金",
+      "error": "no_match",
+      "error_msg": "115/11 月自結損益尚未公告",
+      "available_titles": [
+        "富邦金控代富邦人壽保險(香港)公告取得StepStone VC \r\nSecondaries Fund VII (Cayman) LP",
+        "富邦金控代子公司台北富邦銀行公告擬取得富邦人壽保險\r\n無擔保累積次順位普通公司債",
+        "富邦金控代子公司台北富邦商業銀行股份有限公司公告\r\n授信資產之債權處分",
+        "公告本公司受邀參加JPMorgan Taiwan Financials Tour",
+        "金控代富邦產險公告危老重建\r\n顧問工程契約累積達五億元以上\r\n(補充110/4/23、115/4/15、115/7/27、115/11/5公告)"
+      ]
+    },
+    {
+      "code": "2882",
+      "name": "國泰金",
+      "error": "no_match",
+      "error_msg": "115/11 月自結損益尚未公告",
+      "available_titles": [
+        "公告本公司受邀參加國泰證券舉辦之投資論壇",
+        "代子公司國泰世華商業銀行公告授信資產之轉讓",
+        "代子公司國泰世華商業銀行公告授信資產之轉讓"
+      ]
+    },
+    {
+      "code": "2883",
+      "name": "凱基金",
+      "error": "no_match",
+      "error_msg": "115/11 月自結損益尚未公告",
+      "available_titles": [
+        "代子公司凱基證券所屬之凱基期貨股份有限公司公告\r\n發行115年度第1次有擔保次順位普通公司債新臺幣參拾億元整\r\n(補充115/09/23公告)"
+      ]
+    },
+    {
+      "code": "2884",
+      "name": "玉山金",
+      "error": "no_match",
+      "error_msg": "115/11 月自結損益尚未公告",
+      "available_titles": [
+        "玉山金控代子公司三商美邦人壽公告\r\n變更公司名稱為「玉山人壽保險股份有限公司」",
+        "玉山金控補充公告114年12月12日所發布重大訊息：\r\n發行一一五年度第二期無擔保普通公司債，\r\n發行金額新臺幣肆拾壹億元整。",
+        "玉山金控代子公司玉山銀行公告取得玉山金控一一五年度第二期\r\n無擔保普通公司債 (補充114/12/12公告)"
+      ]
+    },
+    {
+      "code": "2885",
+      "name": "元大金",
+      "error": "no_match",
+      "error_msg": "115/11 月自結損益尚未公告",
+      "available_titles": [
+        "元大金控代子公司元大證券公告取得\r\n元大期貨股份有限公司115年度第四次有擔保次順位普通公司債",
+        "元大金控代子公司元大投信公告董事會代行股東臨時會\r\n重要決議事項",
+        "元大金控代子公司元大投信公告董事會選任董事長及\r\n副董事長",
+        "元大金控代子公司元大投信公告董事會代行股東臨時會\r\n職權決議解除第十四屆董事競業禁止之限制"
+      ]
+    },
+    {
+      "code": "2886",
+      "name": "兆豐金",
+      "error": "no_match",
+      "error_msg": "115/11 月自結損益尚未公告",
+      "available_titles": [
+        "代本公司之子公司兆豐資產管理股份有限公司公告處分不動產",
+        "代本公司之子公司兆豐票券金融(股)公司公告取得\r\n威健實業(股)公司國內第八次無擔保轉換公司債",
+        "本公司將於116/01/04~116/01/05參與\r\n高盛(Goldman Sachs)舉辦之線上外資法人投資說明會",
+        "代本公司之子公司兆豐國際商業銀行股份有限公司公告\r\n其董事會通過對財團法人兆豐國際商業銀行文教基金會之116年度\r\n捐贈案",
+        "代本公司之子公司兆豐國際商業銀行股份有限公司公告\r\n其董事會通過對財團法人兆豐慈善基金會之116年度捐贈案"
+      ]
+    },
+    {
+      "code": "2887",
+      "name": "台新新光金",
+      "error": "no_match",
+      "error_msg": "115/11 月自結損益尚未公告",
+      "available_titles": [
+        "本公司代子公司台新期貨公告設立發言人及代理發言人",
+        "本公司代子公司台新期貨公告設立財務主管",
+        "本公司代子公司台新銀行公告擬取得授信資產",
+        "本公司代子公司台新銀行公告擬取得台新新光金融控股股份有限公司無擔保普通公司債",
+        "本公司代子公司台新證創投公告與元富創投合併基準日\r\n暨合併增資發行新股基準日"
+      ]
+    },
+    {
+      "code": "2889",
+      "name": "國票金",
+      "announcement_date": "115/12/07",
+      "announcement_title": "公告本公司115年11月份自結盈餘",
+      "source_url": "https://mops.twse.com.tw/mops/web/t05st02?co_id=2889&seq_no=1&TYPEK=all",
+      "holding_company": {
+        "name": "國票金控",
+        "monthly_profit": 3,
+        "cumulative_profit": 3775,
+        "monthly_eps": null,
+        "cumulative_eps": 1.03,
+        "cumulative_profit_yoy_pct": 82.3,
+        "cumulative_profit_yoy_abs": 1704.0,
+        "cumulative_profit_yoy_status": "normal",
+        "cumulative_profit_yoy_reason": ""
+      },
+      "subsidiaries": [
+        {
+          "name": "國際票券",
+          "monthly_profit": 211,
+          "cumulative_profit": 2474,
+          "monthly_eps": null,
+          "cumulative_eps": 1.32,
+          "cumulative_profit_yoy_pct": 40.5,
+          "cumulative_profit_yoy_abs": 713.0,
+          "cumulative_profit_yoy_status": "normal",
+          "cumulative_profit_yoy_reason": ""
+        },
+        {
+          "name": "國票證券",
+          "monthly_profit": -51,
+          "cumulative_profit": 3411,
+          "monthly_eps": null,
+          "cumulative_eps": 2.97,
+          "cumulative_profit_yoy_pct": 198.4,
+          "cumulative_profit_yoy_abs": 2268.0,
+          "cumulative_profit_yoy_status": "normal",
+          "cumulative_profit_yoy_reason": ""
+        }
+      ],
+      "unit": "百萬元",
+      "report_month": "115/11",
+      "parse_method": "llm",
+      "news_checked_at": "2026-12-08T07:18:57.733630",
+      "news_summary": "**重點**\n\n國票金控（2889）於 2026 年 12 月 7 日公布 2026 年 11 月自結稅後純益 269 萬元，累計前 11 月稅後純益 37 億 7,492 萬元，年增 82.23%，每股純益（EPS）1.03 元，11 月底每股淨值 12.59 元。\n單月獲利與上個月稅後純益 7,956 萬元相比月減 96.6%，主要拖累來自子公司國票證券受 11 月台股震盪收跌影響，權證業務收益減退，單月稅後虧損 5,067 萬元；另國票創投因轉投資國旺租賃增提備抵呆帳損失，累計前 11 月仍呈虧損。\n\n**子公司明細**\n- 國際票券：\n11 月稅後純益 2 億 1,086 萬元，累計 1 至 11 月稅後純益 24 億 7,363 萬元，年增 40.47%；\n獲利成長主因在於票券業務的部位評價、利息淨收益及手續費收入同步提升。\n\n- 國票證券：\n受 11 月台股震盪收跌影響，權證業務收益有所減退，單月稅後虧損 5,067 萬元；惟累計 1 至 11 月稅後純益 34 億 1,053 萬元，仍較去年同期大幅成長 198.28%，主要受惠於台股交投持續活絡，經紀業務收益倍增；自營業務方面，期貨衍生性商品、股票及認購（售）權證等各類部位操作績效良好，相關收益大幅增長。\n\n- 國票創投：\n累計 1 至 11 月本業獲利 4,636 萬元，較去年同期減少 79.84%，主因投資個股之評價及處分收益縮減；另因中國大陸轉投資之國旺租賃受當地經濟情勢疲弱影響，增提備抵呆帳損失，整體獲利轉為虧損，累計 1 至 11 月稅後損失 3 億 9,306 萬元。",
+      "news_sources": [
+        {
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5665579",
+          "title": "台股重挫國票證盈轉虧 拖累國票金11月獲利月減96.62％ - 自由財經"
+        },
+        {
+          "url": "https://udn.com/news/story/7252/9925286",
+          "title": "國票金獲利／11月僅賺269萬元、月減96% 累計前十一月EPS 1.03元"
+        }
+      ],
+      "news_generated_at": "2026-12-08T07:19:17.295908"
+    },
+    {
+      "code": "2890",
+      "name": "永豐金",
+      "error": "no_match",
+      "error_msg": "115/11 月自結損益尚未公告",
+      "available_titles": [
+        "永豐金控公告其與子公司115年9月合併自結損益",
+        "永豐金控代子公司京城銀行公告與關係人京城證券之不動產租約提前終止",
+        "永豐金控代子公司京城證券公告向關係人京城商業銀行\r\n處分使用權資產（提前終止租約）",
+        "永豐金控代子公司永豐銀行公告訂定與京城銀行合併基準日\r\n暨合併增資發行新股基準日",
+        "永豐金控代子公司京城銀行公告訂定與永豐銀行合併基準日"
+      ]
+    },
+    {
+      "code": "2891",
+      "name": "中信金",
+      "error": "no_match",
+      "error_msg": "115/11 月自結損益尚未公告",
+      "available_titles": [
+        "代子公司中國信託商業銀行公告授信資產之轉讓",
+        "代子公司台灣人壽公告發生資通安全事件",
+        "代子公司中國信託商業銀行公告授信資產之轉讓"
+      ]
+    },
+    {
+      "code": "2892",
+      "name": "第一金",
+      "error": "no_match",
+      "error_msg": "115/11 月自結損益尚未公告",
+      "available_titles": [
+        "代子公司第一金人壽保險股份有限公司公告\r\n方螢基先生代理董事長職務"
+      ]
+    },
+    {
+      "code": "5880",
+      "name": "合庫金",
+      "error": "no_match",
+      "error_msg": "115/11 月自結損益尚未公告",
+      "available_titles": [
+        "代子公司合作金庫證券公告向合作金庫商業銀行取得使用權資產(補充115/11/20公告)",
+        "代子公司合作金庫商業銀行補充公告發行115年度第5期\r\n無擔保一般順位金融債券新臺幣壹拾億元整。"
+      ]
+    }
+  ]
+}
