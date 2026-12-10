@@ -10,20 +10,66 @@
     "raw_source": "原始數據：公開資訊觀測站（MOPS）各金控月自結損益公告；市場概況：Yahoo Finance、TWSE"
   },
   "report_period": "115/11",
-  "last_updated": "2026-12-09T23:22:55.262244",
-  "success_count": 2,
-  "fail_count": 11,
+  "last_updated": "2026-12-10T09:58:10.962007",
+  "success_count": 4,
+  "fail_count": 9,
   "companies": [
     {
       "code": "2880",
       "name": "華南金",
-      "error": "no_match",
-      "error_msg": "115/11 月自結損益尚未公告",
-      "available_titles": [
-        "代子公司華南永昌綜合證券股份有限公司公告其子公司華南\r\n永昌證券控股有限公司清算完結",
-        "代子公司華南永昌證券控股有限公司公告董事解任",
-        "代子公司華南商業銀行公告授信資產之轉讓"
-      ]
+      "announcement_date": "115/12/10",
+      "announcement_title": "公告本公司115年11月份自結盈餘",
+      "source_url": "https://mops.twse.com.tw/mops/web/t05st02?co_id=2880&seq_no=1&TYPEK=all",
+      "holding_company": {
+        "name": "華南金控",
+        "monthly_profit": 1571,
+        "cumulative_profit": 30027,
+        "monthly_eps": null,
+        "cumulative_eps": 2.14,
+        "cumulative_profit_yoy_pct": 23.0,
+        "cumulative_profit_yoy_abs": 5611.0,
+        "cumulative_profit_yoy_status": "normal",
+        "cumulative_profit_yoy_reason": ""
+      },
+      "subsidiaries": [
+        {
+          "name": "華南銀行",
+          "monthly_profit": 1627,
+          "cumulative_profit": 24704,
+          "monthly_eps": null,
+          "cumulative_eps": 2.32,
+          "cumulative_profit_yoy_pct": 9.5,
+          "cumulative_profit_yoy_abs": 2138.0,
+          "cumulative_profit_yoy_status": "normal",
+          "cumulative_profit_yoy_reason": ""
+        },
+        {
+          "name": "華南永昌證券",
+          "monthly_profit": 139,
+          "cumulative_profit": 4501,
+          "monthly_eps": null,
+          "cumulative_eps": 6.87,
+          "cumulative_profit_yoy_pct": 148.1,
+          "cumulative_profit_yoy_abs": 2687.0,
+          "cumulative_profit_yoy_status": "normal",
+          "cumulative_profit_yoy_reason": ""
+        },
+        {
+          "name": "華南產險",
+          "monthly_profit": 37,
+          "cumulative_profit": 1782,
+          "monthly_eps": null,
+          "cumulative_eps": 8.9,
+          "cumulative_profit_yoy_pct": 15.7,
+          "cumulative_profit_yoy_abs": 242.0,
+          "cumulative_profit_yoy_status": "normal",
+          "cumulative_profit_yoy_reason": ""
+        }
+      ],
+      "unit": "百萬元",
+      "report_month": "115/11",
+      "parse_method": "llm",
+      "news_checked_at": "2026-12-10T09:58:11.657710"
     },
     {
       "code": "2881",
@@ -220,18 +266,68 @@
       "unit": "百萬元",
       "report_month": "115/11",
       "parse_method": "llm",
-      "news_checked_at": "2026-12-09T23:23:42.923689"
+      "news_checked_at": "2026-12-10T09:58:28.345813",
+      "news_summary": "**重點**\n\n永豐金控於2026年12月9日公布2026年11月自結獲利，單月稅後純益僅4.66億元，月減73%、年減77%，單月EPS為0.03元，年化ROE降至1.92%。\n永豐金說明，11月獲利大幅下滑的主因為創投子公司受資本市場波動產生資本損失、京城銀行提列較高呆帳費用，以及母公司受最低稅負制影響導致所得稅費用增加，僅部分被證券子公司因已實現損失產生的所得稅利益所抵銷。\n儘管單月表現疲軟，\n累計前11月稅後純益仍達389.98億元（年增56%），每股盈餘2.63元，年化ROE達15.09%，各財務指標皆創歷史同期新高。\n\n**子公司明細**\n- 永豐銀行：11月稅後純益12.96億元，月減7%、年增2%，主因利息與手續費淨收益較上月減少，部分由營業費用及呆帳費用下降所抵銷；累計前11月稅後純益216.69億元，年增14%，連續第六年改寫獲利新高，受惠於利息淨收益及手續費淨收益年增幅分別達22%與10%。\n\n- 永豐金證券：11月稅後純益8.40億元，月增127%、年增85%，主要受惠於已實現損失帶來所得稅利益，抵銷手續費收入減少的影響；累計前11月稅後純益128.55億元，年增121%，創歷史同期新高，主要受惠於經紀與泛財管手續費淨收益成長及資本利得表現較佳，手續費淨收益年增達100%。\n\n- 京城銀行：11月因呆帳費用較高及利息淨收益減少，單月稅後純損1.68億元。\n累計前11月稅後純益51.74億元，扣除處分國際租賃事業利益及可辨認無形資產攤銷費用後，對永豐金獲利貢獻為44.89億元，主要受惠於利息淨收益、手續費淨收益及金融交易淨收益成長。",
+      "news_sources": [
+        {
+          "url": "https://www.ctee.com.tw/news/20261210700175-439901",
+          "title": "雙核心挹注 永豐金獲利衝高 - 日報 - 工商時報",
+          "published_at": "2026-12-10"
+        }
+      ],
+      "news_generated_at": "2026-12-10T09:58:47.664845"
     },
     {
       "code": "2891",
       "name": "中信金",
-      "error": "no_match",
-      "error_msg": "115/11 月自結損益尚未公告",
-      "available_titles": [
-        "代子公司中國信託商業銀行公告授信資產之轉讓",
-        "代子公司台灣人壽公告發生資通安全事件",
-        "代子公司中國信託商業銀行公告授信資產之轉讓"
-      ]
+      "announcement_date": "115/12/10",
+      "announcement_title": "中國信託金融控股股份有限公司公告本公司暨主要子公司\r\n115年度十一月份自結盈餘",
+      "source_url": "https://mops.twse.com.tw/mops/web/t05st02?co_id=2891&seq_no=1&TYPEK=all",
+      "holding_company": {
+        "name": "中信金控",
+        "monthly_profit": 5515,
+        "cumulative_profit": 74065,
+        "monthly_eps": null,
+        "cumulative_eps": 3.73,
+        "cumulative_profit_yoy_pct": -0.4,
+        "cumulative_profit_yoy_abs": -287.0,
+        "cumulative_profit_yoy_status": "normal",
+        "cumulative_profit_yoy_reason": "跨越 2026 年壽險新制；YoY 依各期原始公告數計算",
+        "fvoci_not_found_count": 1
+      },
+      "subsidiaries": [
+        {
+          "name": "中國信託銀行",
+          "monthly_profit": 5507,
+          "cumulative_profit": 60541,
+          "monthly_eps": null,
+          "cumulative_eps": 3.24,
+          "cumulative_profit_yoy_pct": 16.3,
+          "cumulative_profit_yoy_abs": 8497.0,
+          "cumulative_profit_yoy_status": "normal",
+          "cumulative_profit_yoy_reason": ""
+        },
+        {
+          "name": "台灣人壽",
+          "monthly_profit": 73,
+          "cumulative_profit": 14502,
+          "monthly_eps": null,
+          "cumulative_eps": 2.33,
+          "cumulative_profit_yoy_pct": -31.5,
+          "cumulative_profit_yoy_abs": -6684.0,
+          "cumulative_profit_yoy_status": "normal",
+          "cumulative_profit_yoy_reason": "跨越 2026 年壽險新制；YoY 依各期原始公告數計算",
+          "fvoci_not_found_count": 1
+        }
+      ],
+      "unit": "百萬元",
+      "report_month": "115/11",
+      "parse_method": "llm",
+      "news_checked_at": "2026-12-10T09:59:17.665257",
+      "news_summary": "無相關說明",
+      "news_sources": [],
+      "news_generated_at": "2026-12-10T09:59:29.128337",
+      "news_retry_count": 1
     },
     {
       "code": "2892",
