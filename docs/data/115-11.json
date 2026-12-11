@@ -10,9 +10,9 @@
     "raw_source": "原始數據：公開資訊觀測站（MOPS）各金控月自結損益公告；市場概況：Yahoo Finance、TWSE"
   },
   "report_period": "115/11",
-  "last_updated": "2026-12-11T01:27:08.823742",
-  "success_count": 4,
-  "fail_count": 9,
+  "last_updated": "2026-12-11T11:09:01.559665",
+  "success_count": 7,
+  "fail_count": 6,
   "companies": [
     {
       "code": "2880",
@@ -127,27 +127,173 @@
     {
       "code": "2885",
       "name": "元大金",
-      "error": "no_match",
-      "error_msg": "115/11 月自結損益尚未公告",
-      "available_titles": [
-        "元大金控代子公司元大證券公告取得\r\n元大期貨股份有限公司115年度第四次有擔保次順位普通公司債",
-        "元大金控代子公司元大投信公告董事會代行股東臨時會\r\n重要決議事項",
-        "元大金控代子公司元大投信公告董事會選任董事長及\r\n副董事長",
-        "元大金控代子公司元大投信公告董事會代行股東臨時會\r\n職權決議解除第十四屆董事競業禁止之限制"
-      ]
+      "announcement_date": "115/12/11",
+      "announcement_title": "元大金控公告115年11月份自結合併損益",
+      "source_url": "https://mops.twse.com.tw/mops/web/t05st02?co_id=2885&seq_no=1&TYPEK=all",
+      "holding_company": {
+        "name": "元大金控",
+        "monthly_profit": 2374,
+        "cumulative_profit": 61980,
+        "monthly_eps": null,
+        "cumulative_eps": 4.47,
+        "cumulative_profit_yoy_pct": 85.9,
+        "cumulative_profit_yoy_abs": 28642.0,
+        "cumulative_profit_yoy_status": "normal",
+        "cumulative_profit_yoy_reason": "跨越 2026 年壽險新制；YoY 依各期原始公告數計算"
+      },
+      "subsidiaries": [
+        {
+          "name": "元大證券",
+          "monthly_profit": 2067,
+          "cumulative_profit": 43504,
+          "monthly_eps": null,
+          "cumulative_eps": 6.11,
+          "cumulative_profit_yoy_pct": 100.8,
+          "cumulative_profit_yoy_abs": 21834.0,
+          "cumulative_profit_yoy_status": "normal",
+          "cumulative_profit_yoy_reason": ""
+        },
+        {
+          "name": "元大銀行",
+          "monthly_profit": 959,
+          "cumulative_profit": 14187,
+          "monthly_eps": null,
+          "cumulative_eps": 1.54,
+          "cumulative_profit_yoy_pct": 38.9,
+          "cumulative_profit_yoy_abs": 3970.0,
+          "cumulative_profit_yoy_status": "normal",
+          "cumulative_profit_yoy_reason": ""
+        },
+        {
+          "name": "元大期貨",
+          "monthly_profit": 465,
+          "cumulative_profit": 3381,
+          "monthly_eps": null,
+          "cumulative_eps": 8.68,
+          "cumulative_profit_yoy_pct": 36.1,
+          "cumulative_profit_yoy_abs": 896.0,
+          "cumulative_profit_yoy_status": "normal",
+          "cumulative_profit_yoy_reason": ""
+        },
+        {
+          "name": "元大人壽",
+          "monthly_profit": -362,
+          "cumulative_profit": 1699,
+          "monthly_eps": null,
+          "cumulative_eps": 0.58,
+          "cumulative_profit_yoy_pct": 305.7,
+          "cumulative_profit_yoy_abs": 2525.0,
+          "cumulative_profit_yoy_status": "normal",
+          "cumulative_profit_yoy_reason": "跨越 2026 年壽險新制；YoY 依各期原始公告數計算"
+        },
+        {
+          "name": "元大投信",
+          "monthly_profit": 584,
+          "cumulative_profit": 6082,
+          "monthly_eps": null,
+          "cumulative_eps": 27.18,
+          "cumulative_profit_yoy_pct": 60.3,
+          "cumulative_profit_yoy_abs": 2289.0,
+          "cumulative_profit_yoy_status": "normal",
+          "cumulative_profit_yoy_reason": ""
+        }
+      ],
+      "unit": "百萬元",
+      "report_month": "115/11",
+      "parse_method": "llm",
+      "news_checked_at": "2026-12-11T11:09:02.192223",
+      "news_summary": "**重點**\n元大金（2885）2026年11月自結稅後純益23.7億元，累計1至11月稅後純益619.8億元、累計稅後每股盈餘（EPS）4.47元，雙雙創下歷史同期新高。\n當月獲利動能以資本市場交投熱絡為主軸，帶動證券子公司全年累計稅後純益大幅成長，年增幅度達100%；銀行端獲利穩健，主要來源為利息淨收益及財管手續費收入。\n\n**子公司明細**\n- 元大證券：今年累計稅後純益435.04億元，年增100%，資本市場交投熱絡為主要驅動因素。\n\n- 元大銀行：11月稅後純益9.59億元，累計達141.9億元，獲利來源為利息淨收益及財管手續費收入。\n\n- 元大人壽：當月稅後淨利為-3.62億元，累計16.99億元（依財報數字）；媒體報導未另行說明壽險虧損原因。\n- 元大期貨：當月稅後純益4.65億元，累計33.81億元（依財報數字）。\n- 元大投信：當月稅後純益5.84億元，累計60.82億元（依財報數字）。",
+      "news_sources": [
+        {
+          "url": "https://money.udn.com/money/story/5613/9934707",
+          "title": "元大金獲利／11月23.7億元 前11月及 EPS 雙創歴史同期新高"
+        },
+        {
+          "url": "https://udn.com/news/story/7252/9934707",
+          "title": "元大金獲利／11月23.7億元 前11月及EPS雙創歴史同期新高"
+        }
+      ],
+      "news_generated_at": "2026-12-11T11:09:19.638703"
     },
     {
       "code": "2886",
       "name": "兆豐金",
-      "error": "no_match",
-      "error_msg": "115/11 月自結損益尚未公告",
-      "available_titles": [
-        "代本公司之子公司兆豐資產管理股份有限公司公告處分不動產",
-        "代本公司之子公司兆豐票券金融(股)公司公告取得\r\n威健實業(股)公司國內第八次無擔保轉換公司債",
-        "本公司將於116/01/04~116/01/05參與\r\n高盛(Goldman Sachs)舉辦之線上外資法人投資說明會",
-        "代本公司之子公司兆豐國際商業銀行股份有限公司公告\r\n其董事會通過對財團法人兆豐國際商業銀行文教基金會之116年度\r\n捐贈案",
-        "代本公司之子公司兆豐國際商業銀行股份有限公司公告\r\n其董事會通過對財團法人兆豐慈善基金會之116年度捐贈案"
-      ]
+      "announcement_date": "115/12/11",
+      "announcement_title": "公告本公司暨主要子公司115年11月份自結合併盈餘",
+      "source_url": "https://mops.twse.com.tw/mops/web/t05st02?co_id=2886&seq_no=1&TYPEK=all",
+      "holding_company": {
+        "name": "兆豐金控",
+        "monthly_profit": 1195,
+        "cumulative_profit": 35526,
+        "monthly_eps": null,
+        "cumulative_eps": 2.4,
+        "cumulative_profit_yoy_pct": 11.0,
+        "cumulative_profit_yoy_abs": 3535.0,
+        "cumulative_profit_yoy_status": "normal",
+        "cumulative_profit_yoy_reason": ""
+      },
+      "subsidiaries": [
+        {
+          "name": "兆豐銀行",
+          "monthly_profit": 2086,
+          "cumulative_profit": 28940,
+          "monthly_eps": null,
+          "cumulative_eps": 2.89,
+          "cumulative_profit_yoy_pct": 9.2,
+          "cumulative_profit_yoy_abs": 2447.0,
+          "cumulative_profit_yoy_status": "normal",
+          "cumulative_profit_yoy_reason": ""
+        },
+        {
+          "name": "兆豐證券",
+          "monthly_profit": -1118,
+          "cumulative_profit": 3250,
+          "monthly_eps": null,
+          "cumulative_eps": 2.71,
+          "cumulative_profit_yoy_pct": 62.4,
+          "cumulative_profit_yoy_abs": 1249.0,
+          "cumulative_profit_yoy_status": "normal",
+          "cumulative_profit_yoy_reason": ""
+        },
+        {
+          "name": "兆豐票券",
+          "monthly_profit": 186,
+          "cumulative_profit": 2879,
+          "monthly_eps": null,
+          "cumulative_eps": 1.91,
+          "cumulative_profit_yoy_pct": 24.5,
+          "cumulative_profit_yoy_abs": 566.0,
+          "cumulative_profit_yoy_status": "normal",
+          "cumulative_profit_yoy_reason": ""
+        },
+        {
+          "name": "兆豐產險",
+          "monthly_profit": 121,
+          "cumulative_profit": 1021,
+          "monthly_eps": null,
+          "cumulative_eps": 3.11,
+          "cumulative_profit_yoy_pct": 36.7,
+          "cumulative_profit_yoy_abs": 274.0,
+          "cumulative_profit_yoy_status": "normal",
+          "cumulative_profit_yoy_reason": ""
+        }
+      ],
+      "unit": "百萬元",
+      "report_month": "115/11",
+      "parse_method": "llm",
+      "news_checked_at": "2026-12-11T11:09:49.639330",
+      "news_summary": "**重點**\n\n兆豐金控（2886）11日公告 2026 年 11 月自結獲利，單月稅後純益 11.95 億元，相較 10 月的 14.83 億元月減 19.42%，累計前 11 月稅後純益 355.26 億元，年增 10.79%，每股稅後純益（EPS）2.4 元，金控、銀行、證券累計前 11 月獲利均續創歷年同期新高。\n單月獲利月減的主因，\n在於兆豐證券受 11 月股市大跌影響，自營及承銷部位呈現虧損，且虧損幅度較 10 月擴大。\n\n**子公司明細**\n- 兆豐銀行：\n前 11 月儘管財務淨收益有所減少，但利息淨收益及手續費淨收益分別年增 17% 及 21%，帶動銀行前 11 月稅後純益 289.4 億元，年增 9.24%。\n\n- 兆豐證券：\n11 月單月獲利受台股波動而虧損，惟今年以來受惠台股交易活絡及客戶交易動能提升，經紀手續費收入及融資利息收入分別年增 95% 及 50%，累計前 11 月稅後純益仍達 32.5 億元，年增 62.36%，續創歷年同期新高。\n\n- 兆豐票券及兆豐產險：\n11 月自結稅後純益分別為 1.86 億元及 1.21 億元，前 11 月稅後純益分別達 28.79 億元及 10.21 億元，較去年同期成長 24.48% 及 24.15%。\n\n- 非銀行子公司整體：\n前 11 月合計稅後純益 75.38 億元，年增 40.63%，對集團獲利貢獻占比提升至 20.66%，較去年同期增加 3.83 個百分點。",
+      "news_sources": [
+        {
+          "url": "https://udn.com/news/story/7252/9934904",
+          "title": "兆豐金獲利／前11月賺355億元EPS 2.4元 金控、銀行、證券續創新高"
+        },
+        {
+          "url": "https://money.udn.com/money/story/5613/9934904",
+          "title": "兆豐金獲利／前11月賺355億元 EPS 2.4元 金控、銀行、證券續創新高"
+        }
+      ],
+      "news_generated_at": "2026-12-11T11:10:12.373084"
     },
     {
       "code": "2887",
@@ -272,16 +418,21 @@
       "unit": "百萬元",
       "report_month": "115/11",
       "parse_method": "llm",
-      "news_checked_at": "2026-12-10T09:58:28.345813",
-      "news_summary": "**重點**\n\n永豐金控於2026年12月9日公布2026年11月自結獲利，單月稅後純益僅4.66億元，月減73%、年減77%，單月EPS為0.03元，年化ROE降至1.92%。\n永豐金說明，11月獲利大幅下滑的主因為創投子公司受資本市場波動產生資本損失、京城銀行提列較高呆帳費用，以及母公司受最低稅負制影響導致所得稅費用增加，僅部分被證券子公司因已實現損失產生的所得稅利益所抵銷。\n儘管單月表現疲軟，\n累計前11月稅後純益仍達389.98億元（年增56%），每股盈餘2.63元，年化ROE達15.09%，各財務指標皆創歷史同期新高。\n\n**子公司明細**\n- 永豐銀行：11月稅後純益12.96億元，月減7%、年增2%，主因利息與手續費淨收益較上月減少，部分由營業費用及呆帳費用下降所抵銷；累計前11月稅後純益216.69億元，年增14%，連續第六年改寫獲利新高，受惠於利息淨收益及手續費淨收益年增幅分別達22%與10%。\n\n- 永豐金證券：11月稅後純益8.40億元，月增127%、年增85%，主要受惠於已實現損失帶來所得稅利益，抵銷手續費收入減少的影響；累計前11月稅後純益128.55億元，年增121%，創歷史同期新高，主要受惠於經紀與泛財管手續費淨收益成長及資本利得表現較佳，手續費淨收益年增達100%。\n\n- 京城銀行：11月因呆帳費用較高及利息淨收益減少，單月稅後純損1.68億元。\n累計前11月稅後純益51.74億元，扣除處分國際租賃事業利益及可辨認無形資產攤銷費用後，對永豐金獲利貢獻為44.89億元，主要受惠於利息淨收益、手續費淨收益及金融交易淨收益成長。",
+      "news_checked_at": "2026-12-11T11:10:42.373661",
+      "news_summary": "**重點**\n\n永豐金控（2890）於 2026 年 12 月 9 日公布 2026 年 11 月自結獲利，單月稅後純益僅 4.66 億元，月減 73%、年減 77%，單月 EPS 為 0.03 元，年化 ROE 為 1.92%。\n永豐金說明，11 月獲利較 10 月大幅下滑，主因創投子公司受資本市場波動產生資本損失、京城銀行提列較高呆帳費用，以及母公司因最低稅負制造成所得稅費用增加，抵銷了證券子公司因已實現損失產生的所得稅利益。\n儘管單月表現偏弱，\n累計前 11 月稅後純益達 389.98 億元（年增 56%），累計 EPS 為 2.63 元，年化 ROE 達 15.09%，各財務指標皆創歷史同期新高。\n\n**子公司明細**\n- 永豐銀行：11 月稅後純益 12.96 億元（月減 7%、年增 2%），因利息與手續費淨收益較上月減少，抵銷營業與呆帳費用下降。累計前 11 月稅後純益 216.69 億元（年增 14%），連續第六年改寫獲利新高，主要靠利息淨收益（年增 22%）與手續費淨收益（年增 10%）雙雙成長帶動，逾放比率維持 0.23%，資產品質穩健。\n\n- 永豐金證券：11 月稅後淨利 8.4 億元，月增 127%，增加主因為證券已實現損失造成所得稅利益，抵銷手續費收入減少的影響。累計前 11 月稅後純益 128.55 億元（年增 121%），創歷史同期新高，受惠於經紀與泛財管手續費淨收益成長及資本利得表現較佳，手續費淨收益年增 100%。\n\n- 京城銀行：11 月因呆帳費用較高及利息淨收益減少，單月稅後純損 1.68 億元。\n累計前 11 月稅後純益為 51.74 億元，扣除處分國際租賃事業利益及可辨認無形資產攤銷費用後，對永豐金獲利貢獻為 44.89 億元，主要受惠於利息淨收益、手續費淨收益及金融交易淨收益成長。",
       "news_sources": [
+        {
+          "url": "https://www.ctee.com.tw/news/20261210700614-430201",
+          "title": "《金融股》永豐金前11月賺389.98億元 獲利創歷史新高 - 證券 - 工商時報",
+          "published_at": "2026-12-10"
+        },
         {
           "url": "https://www.ctee.com.tw/news/20261210700175-439901",
           "title": "雙核心挹注 永豐金獲利衝高 - 日報 - 工商時報",
           "published_at": "2026-12-10"
         }
       ],
-      "news_generated_at": "2026-12-10T09:58:47.664845"
+      "news_generated_at": "2026-12-11T11:11:02.203599"
     },
     {
       "code": "2891",
@@ -366,11 +517,63 @@
     {
       "code": "2892",
       "name": "第一金",
-      "error": "no_match",
-      "error_msg": "115/11 月自結損益尚未公告",
-      "available_titles": [
-        "代子公司第一金人壽保險股份有限公司公告\r\n方螢基先生代理董事長職務"
-      ]
+      "announcement_date": "115/12/11",
+      "announcement_title": "公告本公司暨主要子公司115年11月份自結合併盈餘數",
+      "source_url": "https://mops.twse.com.tw/mops/web/t05st02?co_id=2892&seq_no=2&TYPEK=all",
+      "holding_company": {
+        "name": "第一金控",
+        "monthly_profit": 1299,
+        "cumulative_profit": 29300,
+        "monthly_eps": null,
+        "cumulative_eps": 2.04,
+        "cumulative_profit_yoy_pct": 14.8,
+        "cumulative_profit_yoy_abs": 3784.0,
+        "cumulative_profit_yoy_status": "normal",
+        "cumulative_profit_yoy_reason": "跨越 2026 年壽險新制；YoY 依各期原始公告數計算"
+      },
+      "subsidiaries": [
+        {
+          "name": "第一銀行",
+          "monthly_profit": 1710,
+          "cumulative_profit": 26935,
+          "monthly_eps": null,
+          "cumulative_eps": 2.15,
+          "cumulative_profit_yoy_pct": 11.0,
+          "cumulative_profit_yoy_abs": 2677.0,
+          "cumulative_profit_yoy_status": "normal",
+          "cumulative_profit_yoy_reason": ""
+        },
+        {
+          "name": "第一金證券",
+          "monthly_profit": 2,
+          "cumulative_profit": 2080,
+          "monthly_eps": null,
+          "cumulative_eps": 3.01,
+          "cumulative_profit_yoy_pct": 122.9,
+          "cumulative_profit_yoy_abs": 1147.0,
+          "cumulative_profit_yoy_status": "normal",
+          "cumulative_profit_yoy_reason": ""
+        },
+        {
+          "name": "第一金人壽",
+          "monthly_profit": -81,
+          "cumulative_profit": 483,
+          "monthly_eps": null,
+          "cumulative_eps": 0.71,
+          "cumulative_profit_yoy_pct": -37.2,
+          "cumulative_profit_yoy_abs": -286.0,
+          "cumulative_profit_yoy_status": "normal",
+          "cumulative_profit_yoy_reason": "跨越 2026 年壽險新制；YoY 依各期原始公告數計算"
+        }
+      ],
+      "unit": "百萬元",
+      "report_month": "115/11",
+      "parse_method": "llm",
+      "news_checked_at": "2026-12-11T11:11:32.204088",
+      "news_summary": "無相關說明",
+      "news_sources": [],
+      "news_generated_at": "2026-12-11T11:11:44.797142",
+      "news_retry_count": 1
     },
     {
       "code": "5880",
