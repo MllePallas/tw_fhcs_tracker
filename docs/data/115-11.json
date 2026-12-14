@@ -10,9 +10,9 @@
     "raw_source": "原始數據：公開資訊觀測站（MOPS）各金控月自結損益公告；市場概況：Yahoo Finance、TWSE"
   },
   "report_period": "115/11",
-  "last_updated": "2026-12-13T23:43:05.065105",
-  "success_count": 7,
-  "fail_count": 6,
+  "last_updated": "2026-12-14T09:42:39.877884",
+  "success_count": 10,
+  "fail_count": 3,
   "companies": [
     {
       "code": "2880",
@@ -101,13 +101,114 @@
     {
       "code": "2882",
       "name": "國泰金",
-      "error": "no_match",
-      "error_msg": "115/11 月自結損益尚未公告",
-      "available_titles": [
-        "公告本公司受邀參加國泰證券舉辦之投資論壇",
-        "代子公司國泰世華商業銀行公告授信資產之轉讓",
-        "代子公司國泰世華商業銀行公告授信資產之轉讓"
-      ]
+      "announcement_date": "115/12/14",
+      "announcement_title": "公告本公司暨主要子公司115年11月自結合併稅後損益",
+      "source_url": "https://mops.twse.com.tw/mops/web/t05st02?co_id=2882&seq_no=1&TYPEK=all",
+      "holding_company": {
+        "name": "國泰金控",
+        "monthly_profit": 3910,
+        "cumulative_profit": 118350,
+        "monthly_eps": null,
+        "cumulative_eps": 7.83,
+        "cumulative_profit_yoy_pct": 8.7,
+        "cumulative_profit_yoy_abs": 9510.0,
+        "cumulative_profit_yoy_status": "normal",
+        "cumulative_profit_yoy_reason": "跨越 2026 年壽險新制；YoY 依各期原始公告數計算",
+        "fvoci_adjusted": {
+          "cumulative_profit": 258200,
+          "monthly_profit": 12480,
+          "delta_vs_original": 139850,
+          "label": "對保留盈餘影響數",
+          "cumulative_eps": 17.36,
+          "source_url": "https://news.cnyes.com/news/id/6692869",
+          "source_quote": "國泰金控(2882-TW)今(14)日公布2026年11月稅後純益39.1億元，累計稅後純益達1,183.5億元，EPS達7.83元；加計FVOCI股票處分損益後，累計前11月對保留盈餘之影響數達2,582億元、每股達17.36元，續創歷史新高。",
+          "original_value_text": "2,582億元、每股達17.36元",
+          "generated_at": "2026-12-14T09:45:41.846287",
+          "yoy_pct": null,
+          "yoy_abs": null,
+          "yoy_status": "not_presented"
+        }
+      },
+      "subsidiaries": [
+        {
+          "name": "國泰人壽",
+          "monthly_profit": 780,
+          "cumulative_profit": 65330,
+          "monthly_eps": null,
+          "cumulative_eps": 10.27,
+          "cumulative_profit_yoy_pct": 9.3,
+          "cumulative_profit_yoy_abs": 5540.0,
+          "cumulative_profit_yoy_status": "normal",
+          "cumulative_profit_yoy_reason": "跨越 2026 年壽險新制；YoY 依各期原始公告數計算",
+          "fvoci_adjusted": {
+            "cumulative_profit": 198140,
+            "delta_vs_original": 132810,
+            "source_url": "https://udn.com/news/story/7252/9939521",
+            "source_quote": "國壽仍是最大貢獻來源，前十一月賣股已實現利得達1,328.1億元，占金控整體近95%；加計稅後純益，對保留盈餘影響數達1,981.4億元。",
+            "original_value_text": "1,981.4億元",
+            "generated_at": "2026-12-14T09:45:41.846166",
+            "yoy_pct": null,
+            "yoy_abs": null,
+            "yoy_status": "not_presented"
+          }
+        },
+        {
+          "name": "國泰世華銀行",
+          "monthly_profit": 3710,
+          "cumulative_profit": 46940,
+          "monthly_eps": null,
+          "cumulative_eps": 3.43,
+          "cumulative_profit_yoy_pct": 12.4,
+          "cumulative_profit_yoy_abs": 5190.0,
+          "cumulative_profit_yoy_status": "normal",
+          "cumulative_profit_yoy_reason": ""
+        },
+        {
+          "name": "國泰產險",
+          "monthly_profit": 130,
+          "cumulative_profit": 3900,
+          "monthly_eps": null,
+          "cumulative_eps": 19.51,
+          "cumulative_profit_yoy_pct": 7.7,
+          "cumulative_profit_yoy_abs": 280.0,
+          "cumulative_profit_yoy_status": "normal",
+          "cumulative_profit_yoy_reason": ""
+        },
+        {
+          "name": "國泰證券",
+          "monthly_profit": 460,
+          "cumulative_profit": 8300,
+          "monthly_eps": null,
+          "cumulative_eps": 10.23,
+          "cumulative_profit_yoy_pct": 104.9,
+          "cumulative_profit_yoy_abs": 4250.0,
+          "cumulative_profit_yoy_status": "normal",
+          "cumulative_profit_yoy_reason": ""
+        },
+        {
+          "name": "國泰投信",
+          "monthly_profit": 330,
+          "cumulative_profit": 3660,
+          "monthly_eps": null,
+          "cumulative_eps": 24.39,
+          "cumulative_profit_yoy_pct": 43.5,
+          "cumulative_profit_yoy_abs": 1110.0,
+          "cumulative_profit_yoy_status": "normal",
+          "cumulative_profit_yoy_reason": ""
+        }
+      ],
+      "unit": "百萬元",
+      "report_month": "115/11",
+      "parse_method": "llm",
+      "news_checked_at": "2026-12-14T09:42:40.398798",
+      "news_summary": "**重點**\n\n國泰金（2882）2026年11月稅後純益39.1億元、月減57%，累計前十一月賺1,183.5億元、年增8.74%，EPS 7.83元。\n單月獲利降溫主要來自\n國壽11月僅賺7.8億元、月減82.2%，CSM穩定釋出及經常性正利差為主要獲利支撐\n，但\n受AI資本支出變現及監管不確定性影響，科技股面臨顯著修正壓力，加以Nvidia管理層變動增添治理疑慮，且伴隨美債利率居高，整體市場波動加劇。\n金控層級方面，\n11月另有85.7億元賣股已實現利得轉入未分配盈餘，單月對保留盈餘影響數達124.8億元；累計前十一月對保留盈餘影響數達2,582億元、每股17.36元，續創歷史新高，增厚明年配息底氣。\n\n**子公司明細**\n- 國泰人壽：\n11月稅後純益7.8億元，累計稅後純益達653.3億元；加計FVOCI股票處分損益，累計前11月對保留盈餘影響數已突破1,980億元，續創歷史新高。\n年迄今累積稅後FVOCI股票處分利得已逾1,300億元；外匯價格變動準備金截至11月底餘額逾1,450億元，11月淨值比仍逾11.4%。\n\n- 國泰世華銀行：\nCUBE卡累計流通卡數超過600萬張，動卡率維持良好；截至11月底逾放比率0.14%，備抵呆帳覆蓋率1,086%，資產品質穩健。\n\n- 國泰產險：\n11月稅後盈餘1.3億元，累計稅後盈餘達39.0億元，續創同期新高；加計FVOCI股票處分損益17.2億元後，累計前11月對保留盈餘影響數達56.2億元。\n\n- 國泰證券：\n11月在台股震盪、交易量自高檔回落下，稅後淨利4.6億元；累計稅後盈餘83.0億元，年成長105%，再創歷史新高，超越2025年全年獲",
+      "news_sources": [
+        {
+          "url": "https://news.cnyes.com/news/id/6673135",
+          "title": "〈國泰金法說〉AI重點筆記2026/11/27"
+        }
+      ],
+      "news_generated_at": "2026-12-14T09:43:07.591302"
     },
     {
       "code": "2883",
@@ -302,15 +403,75 @@
     {
       "code": "2887",
       "name": "台新新光金",
-      "error": "no_match",
-      "error_msg": "115/11 月自結損益尚未公告",
-      "available_titles": [
-        "本公司代子公司台新期貨公告設立發言人及代理發言人",
-        "本公司代子公司台新期貨公告設立財務主管",
-        "本公司代子公司台新銀行公告擬取得授信資產",
-        "本公司代子公司台新銀行公告擬取得台新新光金融控股股份有限公司無擔保普通公司債",
-        "本公司代子公司台新證創投公告與元富創投合併基準日\r\n暨合併增資發行新股基準日"
-      ]
+      "announcement_date": "115/12/14",
+      "announcement_title": "公告本公司暨主要子公司115年11月份合併自結業績資料",
+      "source_url": "https://mops.twse.com.tw/mops/web/t05st02?co_id=2887&seq_no=1&TYPEK=all",
+      "holding_company": {
+        "name": "台新新光金控",
+        "monthly_profit": 2840,
+        "cumulative_profit": 71980,
+        "monthly_eps": null,
+        "cumulative_eps": 2.77,
+        "cumulative_profit_yoy_pct": 112.5,
+        "cumulative_profit_yoy_abs": 38110.0,
+        "cumulative_profit_yoy_status": "normal",
+        "cumulative_profit_yoy_reason": "2025/07/24 台新與新光金控合併；7 月為非完整合併月份"
+      },
+      "subsidiaries": [
+        {
+          "name": "台新銀行",
+          "monthly_profit": 2520,
+          "cumulative_profit": 24460,
+          "monthly_eps": null,
+          "cumulative_eps": 1.99,
+          "cumulative_profit_yoy_pct": 24.9,
+          "cumulative_profit_yoy_abs": 4870.0,
+          "cumulative_profit_yoy_status": "normal",
+          "cumulative_profit_yoy_reason": ""
+        },
+        {
+          "name": "新光銀行",
+          "monthly_profit": 370,
+          "cumulative_profit": 8510,
+          "monthly_eps": null,
+          "cumulative_eps": 1.71,
+          "cumulative_profit_yoy_pct": 146.0,
+          "cumulative_profit_yoy_abs": 5050.0,
+          "cumulative_profit_yoy_status": "normal",
+          "cumulative_profit_yoy_reason": "2025/07/24 台新與新光金控合併；7 月為非完整合併月份"
+        },
+        {
+          "name": "新光人壽",
+          "monthly_profit": 1180,
+          "cumulative_profit": 35440,
+          "monthly_eps": null,
+          "cumulative_eps": 3.84,
+          "cumulative_profit_yoy_pct": 694.6,
+          "cumulative_profit_yoy_abs": 30980.0,
+          "cumulative_profit_yoy_status": "normal",
+          "cumulative_profit_yoy_reason": "2025/07/24 台新與新光金控合併；7 月為非完整合併月份",
+          "fvoci_not_found_count": 1
+        },
+        {
+          "name": "台新證券",
+          "monthly_profit": -550,
+          "cumulative_profit": 6970,
+          "monthly_eps": null,
+          "cumulative_eps": 2.78,
+          "cumulative_profit_yoy_pct": 280.9,
+          "cumulative_profit_yoy_abs": 5140.0,
+          "cumulative_profit_yoy_status": "normal",
+          "cumulative_profit_yoy_reason": "2025/07/24 台新與新光金控合併；7 月為非完整合併月份"
+        }
+      ],
+      "unit": "百萬元",
+      "report_month": "115/11",
+      "parse_method": "llm",
+      "news_checked_at": "2026-12-14T09:43:37.591872",
+      "news_summary": "無相關說明",
+      "news_sources": [],
+      "news_generated_at": "2026-12-14T09:43:47.462030",
+      "news_retry_count": 1
     },
     {
       "code": "2889",
@@ -573,31 +734,128 @@
       "unit": "百萬元",
       "report_month": "115/11",
       "parse_method": "llm",
-      "news_checked_at": "2026-12-13T09:17:05.887144",
-      "news_summary": "**重點**\n\n台股11月大盤下殺，最終收在41,119.55點，整月下跌9.05%，加上新台幣曾貶破33元關卡，金融市場劇烈波動衝擊金控獲利。\n受到子公司11月獲利波動影響，第一金11月稅後純益為12.99億元，月減26.8%；累計前11月稅後純益達293億元，年增14.8%，EPS 2.04元，前11月獲利已超越去年全年的269.33億元。\n子公司層面，\n銀行業務獲利平穩，證券交易收入縮減，人壽淨損收斂\n，為當月三大主軸變化。\n\n**子公司明細**\n- 第一銀行：\n11月稅後淨利17.10億元，月減14.6%；累計前11月稅後純益達269.35億元，年增11.0%。\n\n- 第一金證券：\n受投資獲利減少影響，11月獲利僅219萬元，月減97.0%；累計前11月稅後純益達20.80億元，年增122.9%。\n\n- 第一金人壽：\n因市場震盪持續影響壽險評價與投資收益，11月稅後淨損收斂，來到8,112萬元；累計前11月稅後純益為4.83億元。",
+      "news_checked_at": "2026-12-14T09:44:17.462598",
+      "news_summary": "**重點**\n\n受金融市場劇烈波動衝擊，台股11月大盤下殺整月下跌9.05％，新台幣亦曾貶破33元關卡\n，致第一金控獲利承壓。\n第一金11月稅後純益為12.99億元，月減26.8％；累計前11月稅後純益達293億元，年增14.8％，每股稅後盈餘（EPS）2.04元，前11月獲利已超越去年全年的269.33億元。\n單月獲利下滑主因為\n銀行業務雖獲利平穩，但證券交易收入縮減、人壽淨損收斂\n，拖累集團整體表現。\n\n**子公司明細**\n- 第一銀行：\n累計前11月稅後純益達269.35億元，年增11.0％。\n銀行本月獲利平穩，核心利息淨收益維持穩定。\n- 第一金證券：\n受投資獲利減少影響，11月獲利來到219萬元，月減97.0％；累計前11月稅後純益達20.80億元，年增122.9％。\n\n- 第一金人壽：\n因市場震盪持續影響壽險的評價與投資收益，11月稅後淨損收斂，來到8,112萬元；累計前11月稅後純益為4.83億元。",
       "news_sources": [
         {
-          "url": "https://www.ctee.com.tw/news/20261211701498-430304",
-          "title": "第一金提前達陣！前11月獲利超車去年 - 金融 - 工商時報",
-          "published_at": "2026-12-11"
+          "url": "https://www.ctee.com.tw/news/20261213700164-439903",
+          "title": "第一金 本土法人力挺 - 日報 - 工商時報",
+          "published_at": "2026-12-13"
         },
         {
           "url": "https://www.ctee.com.tw/news/20261212700095-439901",
           "title": "股匯雙殺衝擊金控獲利！7家前11月仍大賺2,736億 中信金稱霸、元大金EPS暫居冠 - 日報 - 工商時報",
           "published_at": "2026-12-12"
+        },
+        {
+          "url": "https://www.ctee.com.tw/news/20261211701498-430304",
+          "title": "第一金提前達陣！前11月獲利超車去年 - 金融 - 工商時報",
+          "published_at": "2026-12-11"
         }
       ],
-      "news_generated_at": "2026-12-13T09:17:18.595846"
+      "news_generated_at": "2026-12-14T09:44:34.345036"
     },
     {
       "code": "5880",
       "name": "合庫金",
-      "error": "no_match",
-      "error_msg": "115/11 月自結損益尚未公告",
-      "available_titles": [
-        "代子公司合作金庫證券公告向合作金庫商業銀行取得使用權資產(補充115/11/20公告)",
-        "代子公司合作金庫商業銀行補充公告發行115年度第5期\r\n無擔保一般順位金融債券新臺幣壹拾億元整。"
-      ]
+      "announcement_date": "115/12/14",
+      "announcement_title": "公告本公司暨主要子公司115年11月份自結合併盈餘",
+      "source_url": "https://mops.twse.com.tw/mops/web/t05st02?co_id=5880&seq_no=1&TYPEK=all",
+      "holding_company": {
+        "name": "合庫金控",
+        "monthly_profit": 1374,
+        "cumulative_profit": 22571,
+        "monthly_eps": null,
+        "cumulative_eps": 1.4,
+        "cumulative_profit_yoy_pct": 14.1,
+        "cumulative_profit_yoy_abs": 2792.0,
+        "cumulative_profit_yoy_status": "normal",
+        "cumulative_profit_yoy_reason": "跨越 2026 年壽險新制；YoY 依各期原始公告數計算"
+      },
+      "subsidiaries": [
+        {
+          "name": "合庫銀行",
+          "monthly_profit": 1741,
+          "cumulative_profit": 21554,
+          "monthly_eps": null,
+          "cumulative_eps": 1.53,
+          "cumulative_profit_yoy_pct": 11.0,
+          "cumulative_profit_yoy_abs": 2135.0,
+          "cumulative_profit_yoy_status": "normal",
+          "cumulative_profit_yoy_reason": ""
+        },
+        {
+          "name": "合庫資產",
+          "monthly_profit": 31,
+          "cumulative_profit": 371,
+          "monthly_eps": null,
+          "cumulative_eps": 1.18,
+          "cumulative_profit_yoy_pct": 6.0,
+          "cumulative_profit_yoy_abs": 21.0,
+          "cumulative_profit_yoy_status": "normal",
+          "cumulative_profit_yoy_reason": ""
+        },
+        {
+          "name": "合庫票券",
+          "monthly_profit": 3,
+          "cumulative_profit": 433,
+          "monthly_eps": null,
+          "cumulative_eps": 0.89,
+          "cumulative_profit_yoy_pct": 37.0,
+          "cumulative_profit_yoy_abs": 117.0,
+          "cumulative_profit_yoy_status": "normal",
+          "cumulative_profit_yoy_reason": ""
+        },
+        {
+          "name": "合庫證券",
+          "monthly_profit": -275,
+          "cumulative_profit": 1334,
+          "monthly_eps": null,
+          "cumulative_eps": 2.56,
+          "cumulative_profit_yoy_pct": 303.0,
+          "cumulative_profit_yoy_abs": 1003.0,
+          "cumulative_profit_yoy_status": "normal",
+          "cumulative_profit_yoy_reason": ""
+        },
+        {
+          "name": "合庫人壽",
+          "monthly_profit": 69,
+          "cumulative_profit": 1476,
+          "monthly_eps": null,
+          "cumulative_eps": 2.14,
+          "cumulative_profit_yoy_pct": 653.1,
+          "cumulative_profit_yoy_abs": 1280.0,
+          "cumulative_profit_yoy_status": "normal",
+          "cumulative_profit_yoy_reason": "跨越 2026 年壽險新制；YoY 依各期原始公告數計算"
+        },
+        {
+          "name": "合庫投信",
+          "monthly_profit": 1,
+          "cumulative_profit": 10,
+          "monthly_eps": null,
+          "cumulative_eps": 0.31,
+          "cumulative_profit_yoy_pct": -16.7,
+          "cumulative_profit_yoy_abs": -2.0,
+          "cumulative_profit_yoy_status": "normal",
+          "cumulative_profit_yoy_reason": ""
+        }
+      ],
+      "unit": "百萬元",
+      "report_month": "115/11",
+      "parse_method": "llm",
+      "news_checked_at": "2026-12-14T09:45:04.345417",
+      "news_summary": "**重點**\n\n合庫金（5880）2026年11月合併稅後淨利為13.74億元，累計至11月合併稅後淨利達233.03億元，較去年同期成長16.68%，續創歷年同期新高紀錄，每股稅後純益（EPS）為1.4元。\n獲利動能主要來自核心子公司合庫銀行、合庫證券及合庫人壽三引擎共同驅動，均同步創下歷年同期新高。\n\n**子公司明細**\n- 合庫人壽：\n合庫人壽累計至11月稅後淨利為14.76億元，較去年同期增加1.28億元，獲利成長動能佳。\n\n- 合庫票券、合庫資產管理及合庫創投：\n累計稅後淨利皆較去年同期增加，獲利持續穩健成長。\n\n- 主要獲利來源子公司合庫銀行、合庫證券及合庫人壽，累計稅後淨利亦皆創下歷年同期新高紀錄。",
+      "news_sources": [
+        {
+          "url": "https://news.cnyes.com/news/id/6260749",
+          "title": "合庫金前11月獲利近199億更勝去年一整年、年增5.27% 挑戰全年創新高"
+        },
+        {
+          "url": "https://news.cnyes.com/news/id/5802685",
+          "title": "合庫金:公告本公司暨主要子公司113年11月份自結合併盈餘"
+        }
+      ],
+      "news_generated_at": "2026-12-14T09:45:20.464572"
     }
   ],
   "market_summary": {
