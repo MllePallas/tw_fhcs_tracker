@@ -10,9 +10,9 @@
     "raw_source": "原始數據：公開資訊觀測站（MOPS）各金控月自結損益公告；市場概況：Yahoo Finance、TWSE"
   },
   "report_period": "115/11",
-  "last_updated": "2026-12-15T17:46:26.077408",
-  "success_count": 12,
-  "fail_count": 1,
+  "last_updated": "2026-12-15T17:55:00.820138",
+  "success_count": 13,
+  "fail_count": 0,
   "companies": [
     {
       "code": "2880",
@@ -422,13 +422,80 @@
     {
       "code": "2884",
       "name": "玉山金",
-      "error": "no_match",
-      "error_msg": "115/11 月自結損益尚未公告",
-      "available_titles": [
-        "玉山金控代子公司三商美邦人壽公告\r\n變更公司名稱為「玉山人壽保險股份有限公司」",
-        "玉山金控補充公告114年12月12日所發布重大訊息：\r\n發行一一五年度第二期無擔保普通公司債，\r\n發行金額新臺幣肆拾壹億元整。",
-        "玉山金控代子公司玉山銀行公告取得玉山金控一一五年度第二期\r\n無擔保普通公司債 (補充114/12/12公告)"
-      ]
+      "announcement_date": "115/12/15",
+      "announcement_title": "公告本公司暨子公司115年11月自結盈餘",
+      "source_url": "https://mops.twse.com.tw/mops/web/t05st02?co_id=2884&seq_no=1&TYPEK=all",
+      "holding_company": {
+        "name": "玉山金控",
+        "monthly_profit": 1600,
+        "cumulative_profit": 36882,
+        "monthly_eps": null,
+        "cumulative_eps": 2.22,
+        "cumulative_profit_yoy_pct": 14.3,
+        "cumulative_profit_yoy_abs": 4605.0,
+        "cumulative_profit_yoy_status": "normal",
+        "cumulative_profit_yoy_reason": ""
+      },
+      "subsidiaries": [
+        {
+          "name": "玉山銀行",
+          "monthly_profit": 3161,
+          "cumulative_profit": 34461,
+          "monthly_eps": null,
+          "cumulative_eps": 2.36,
+          "cumulative_profit_yoy_pct": 11.2,
+          "cumulative_profit_yoy_abs": 3471.0,
+          "cumulative_profit_yoy_status": "normal",
+          "cumulative_profit_yoy_reason": ""
+        },
+        {
+          "name": "玉山人壽",
+          "monthly_profit": -1313,
+          "cumulative_profit": -1298,
+          "monthly_eps": null,
+          "cumulative_eps": -0.2,
+          "cumulative_profit_yoy_pct": null,
+          "cumulative_profit_yoy_abs": null,
+          "cumulative_profit_yoy_status": "missing",
+          "cumulative_profit_yoy_reason": "跨越 2026 年壽險新制；YoY 依各期原始公告數計算"
+        },
+        {
+          "name": "玉山證券",
+          "monthly_profit": 233,
+          "cumulative_profit": 4646,
+          "monthly_eps": null,
+          "cumulative_eps": 8.41,
+          "cumulative_profit_yoy_pct": 99.0,
+          "cumulative_profit_yoy_abs": 2311.0,
+          "cumulative_profit_yoy_status": "normal",
+          "cumulative_profit_yoy_reason": ""
+        },
+        {
+          "name": "玉山創投",
+          "monthly_profit": -498,
+          "cumulative_profit": 238,
+          "monthly_eps": null,
+          "cumulative_eps": 0.43,
+          "cumulative_profit_yoy_pct": 201.3,
+          "cumulative_profit_yoy_abs": 159.0,
+          "cumulative_profit_yoy_status": "normal",
+          "cumulative_profit_yoy_reason": ""
+        },
+        {
+          "name": "玉山投信",
+          "monthly_profit": 35,
+          "cumulative_profit": 545,
+          "monthly_eps": null,
+          "cumulative_eps": 18.19,
+          "cumulative_profit_yoy_pct": 222.5,
+          "cumulative_profit_yoy_abs": 376.0,
+          "cumulative_profit_yoy_status": "normal",
+          "cumulative_profit_yoy_reason": ""
+        }
+      ],
+      "unit": "百萬元",
+      "report_month": "115/11",
+      "parse_method": "llm"
     },
     {
       "code": "2885",
