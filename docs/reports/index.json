@@ -2,6 +2,21 @@
   "_readme": "報告期間使用西元 YYYY/MM。只有提交核准的月份 Markdown 後才發布；meta 標示資料是否已更新。",
   "reports": [
     {
+      "period": "2026/11",
+      "manual": true,
+      "data_hash": "8dd04b16a509ce79ff5c1f07dd566c06b56d2c460b293ccfd9348fda9e97e59b",
+      "data_changed": false,
+      "headline": "13 家金控 11 月單月稅後淨利合計 227.2 億元，較 10 月減少 133.9 億元（−37.1%）；國泰金月減 51.8 億元、元大金月減 22.7 億元，兩家合占淨減額 55.7%。",
+      "generated_at": "2026-12-15T10:16:09.966272+00:00",
+      "manual_output_hash": "a12ce27f6a9689e1501347c680ffaace9df0a956057c075ae87ba12db0cca903",
+      "data_hash_schema": 2,
+      "file": "2026-11.md",
+      "html_file": "2026-11.html",
+      "pack_file": "2026-11.pack.json",
+      "title": "2026/11 金控月獲利分析報告",
+      "source": "人工審閱後發布"
+    },
+    {
       "period": "2026/10",
       "manual": true,
       "data_hash": "9446ccd133ba75d3b17d011682b6e36b3778c3e084ddedc355eb22797ae6a324",

@@ -92,3 +92,13 @@ test('market direction ties have stable order across operating systems',()=>{
   const lifeTaiex=p.market_history.find(r=>r.industry==='life'&&r.market_key==='taiex');
   assert.deepEqual(lifeTaiex.most.map(r=>r.name),['凱基人壽','國泰人壽']);
 });
+test('December rename keeps E.SUN Life comparable with November San Shang Life',()=>{
+  const p=P.build(history,rules,'2026/11');
+  const life=p.subsidiaries.find(r=>r.name==='玉山人壽');
+  assert.equal(life.mom.base,-1.28);
+  assert.ok(Math.abs(life.mom.delta-(-11.85))<1e-8);
+  assert.equal(p.group_stats.life.mom_cohort_count,9);
+  const parent=p.attribution.find(r=>r.code==='2884');
+  assert.ok(Math.abs(parent.life-(-11.85))<1e-8);
+  assert.notEqual(parent.other,null);
+});

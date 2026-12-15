@@ -145,22 +145,23 @@
     function groupAt(p,industry) {
       const before=A.shift(p,-1),lastYear=A.shift(p,-12);
       const current=entities(p,industry),previous=entities(before,industry),old=entities(lastYear,industry);
-      const lookup=list=>new Map(list.map(r=>[`${r.code}|${r.name}`,r]));
+      const key=r=>`${r.code}|${rules.aliases?.[r.name]||r.name}`;
+      const lookup=list=>new Map(list.map(r=>[key(r),r]));
       const prevMap=lookup(previous),oldMap=lookup(old);
       const compatible=(baseMap,basePeriod)=>current.filter(r=>A.finite(r.monthly)&&
-        A.finite(baseMap.get(`${r.code}|${r.name}`)?.monthly)&&!scopeChanged(r.code,r.name,p,basePeriod,industry));
+        A.finite(baseMap.get(key(r))?.monthly)&&!scopeChanged(r.code,r.name,p,basePeriod,industry));
       const matched=compatible(prevMap,before),yearMatched=compatible(oldMap,lastYear);
-      const changes=matched.map(r=>({code:r.code,name:r.name,current:r.monthly,previous:prevMap.get(`${r.code}|${r.name}`).monthly,
-        delta:r.monthly-prevMap.get(`${r.code}|${r.name}`).monthly,
-        mom:cmp(r.monthly,prevMap.get(`${r.code}|${r.name}`).monthly)}));
+      const changes=matched.map(r=>({code:r.code,name:r.name,current:r.monthly,previous:prevMap.get(key(r)).monthly,
+        delta:r.monthly-prevMap.get(key(r)).monthly,
+        mom:cmp(r.monthly,prevMap.get(key(r)).monthly)}));
       const currentSum=sum(matched.map(r=>r.monthly)),previousSum=sum(changes.map(r=>r.previous));
       const net=currentSum-previousSum,topChanges=[...changes].filter(r=>Math.sign(r.delta)===Math.sign(net))
         .sort((a,b)=>Math.abs(b.delta)-Math.abs(a.delta)).slice(0,2);
       const topProfit=[...matched].sort((a,b)=>b.monthly-a.monthly).slice(0,2);
       const previousTop=[...changes].sort((a,b)=>b.previous-a.previous).slice(0,2);
-      const matchedYoY=sum(yearMatched.map(r=>r.monthly)),baseYoY=sum(yearMatched.map(r=>oldMap.get(`${r.code}|${r.name}`).monthly));
+      const matchedYoY=sum(yearMatched.map(r=>r.monthly)),baseYoY=sum(yearMatched.map(r=>oldMap.get(key(r)).monthly));
       const pctValues=changes.map(r=>r.mom.pct).filter(A.finite);
-      const currentKeys=new Set(current.map(r=>`${r.code}|${r.name}`)),previousKeys=new Set(previous.map(r=>`${r.code}|${r.name}`));
+      const currentKeys=new Set(current.map(key)),previousKeys=new Set(previous.map(key));
       const comparable=current.length===previous.length&&matched.length===current.length&&
         current.every(r=>A.finite(r.monthly))&&previous.every(r=>A.finite(r.monthly))&&
         [...currentKeys].every(key=>previousKeys.has(key));
