@@ -339,10 +339,14 @@
           "source_url": "https://udn.com/news/story/7252/9939715",
           "source_quote": "凱基金表示，累計前十一月股票處分利益共621.34億元，加計稅後獲利，合計對保留盈餘貢獻達1,019.01億元，約當每股普通股貢獻5.97元",
           "original_value_text": "1,019.01 億元（累計前十一月股票處分利益共621.34億元，加計稅後獲利397.67億元）",
-          "generated_at": "2026-12-15T05:02:19.236663",
+          "generated_at": "2026-12-17T10:40:16.424071",
           "yoy_pct": null,
           "yoy_abs": null,
-          "yoy_status": "not_presented"
+          "yoy_status": "not_presented",
+          "monthly_profit": 2232.0,
+          "monthly_source_url": "https://www.kgi.com/zh-tw/press/news-detail-content?id=ab8cedf82dd34e74a1962fcba8a7e1f8&dtlsrc=ce44e7f6813e4e76a4eacf65ef9388d8",
+          "monthly_source_quote": "11月FVOCI股票處分利益約18.77億元，加計單月稅後獲利，合計對保留盈餘貢獻達22.32億元",
+          "manual": true
         }
       },
       "subsidiaries": [
@@ -941,10 +945,15 @@
             "source_url": "https://udn.com/news/story/7239/9932804",
             "source_quote": "台灣人壽累計前十一月稅後獲利為145.02億元，加計FVOCI權益工具稅後處分利益575.25億元，兩者合計對保留盈餘影響共720.27億元。",
             "original_value_text": "720.27億元",
-            "generated_at": "2026-12-11T01:29:33.240001",
+            "generated_at": "2026-12-17T10:40:16.424071",
             "yoy_pct": null,
             "yoy_abs": null,
-            "yoy_status": "not_presented"
+            "yoy_status": "not_presented",
+            "monthly_profit": -1207.0,
+            "monthly_source_url": "https://www.storm.mg/article/11189834",
+            "monthly_source_quote": "台灣人壽11月稅後純益0.73億元、年減95.2%，前11月稅後純益145.02億元、年減46.1%。至於FVOCI股票處分損益，11月有12.8億元的處分損失。",
+            "monthly_note": "當月加計數＝稅後純益0.73億＋FVOCI處分損失−12.8億＝−12.07億（與累計720.27億−10月732.34億＝−12.07億吻合）",
+            "manual": true
           }
         }
       ],
