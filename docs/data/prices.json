@@ -7,83 +7,83 @@
     "attribution": "使用本資料須標示來源：台灣金控月自結獲利追蹤（Mandy Chao），https://github.com/MllePallas/tw_fhcs_tracker，CC BY 4.0",
     "raw_source": "收盤價：TWSE 每日收盤行情（MI_INDEX）／TWSE OpenAPI（STOCK_DAY_ALL），缺值以 Yahoo Finance 補；已發行普通股數：TWSE OpenAPI（t187ap03_L 上市公司基本資料）"
   },
-  "generated_at": "2026-11-26T15:53:57+08:00",
+  "generated_at": "2026-12-17T10:29:25+08:00",
   "prices": {
     "2880": {
-      "close": 44.2,
-      "date": "2026-11-26",
+      "close": 39.0,
+      "date": "2026-12-16",
       "source": "TWSE 每日收盤行情 MI_INDEX",
       "name": "華南金"
     },
     "2881": {
-      "close": 138.5,
-      "date": "2026-11-26",
+      "close": 122.5,
+      "date": "2026-12-16",
       "source": "TWSE 每日收盤行情 MI_INDEX",
       "name": "富邦金"
     },
     "2882": {
-      "close": 104.5,
-      "date": "2026-11-26",
+      "close": 90.8,
+      "date": "2026-12-16",
       "source": "TWSE 每日收盤行情 MI_INDEX",
       "name": "國泰金"
     },
     "2883": {
-      "close": 31.1,
-      "date": "2026-11-26",
+      "close": 26.9,
+      "date": "2026-12-16",
       "source": "TWSE 每日收盤行情 MI_INDEX",
       "name": "凱基金"
     },
     "2884": {
-      "close": 40.0,
-      "date": "2026-11-26",
+      "close": 37.4,
+      "date": "2026-12-16",
       "source": "TWSE 每日收盤行情 MI_INDEX",
       "name": "玉山金"
     },
     "2885": {
-      "close": 63.8,
-      "date": "2026-11-26",
+      "close": 55.0,
+      "date": "2026-12-16",
       "source": "TWSE 每日收盤行情 MI_INDEX",
       "name": "元大金"
     },
     "2886": {
-      "close": 48.25,
-      "date": "2026-11-26",
+      "close": 46.95,
+      "date": "2026-12-16",
       "source": "TWSE 每日收盤行情 MI_INDEX",
       "name": "兆豐金"
     },
     "2887": {
-      "close": 35.3,
-      "date": "2026-11-26",
+      "close": 29.35,
+      "date": "2026-12-16",
       "source": "TWSE 每日收盤行情 MI_INDEX",
       "name": "台新新光金"
     },
     "2889": {
-      "close": 14.8,
-      "date": "2026-11-26",
+      "close": 13.45,
+      "date": "2026-12-16",
       "source": "TWSE 每日收盤行情 MI_INDEX",
       "name": "國票金"
     },
     "2890": {
-      "close": 35.55,
-      "date": "2026-11-26",
+      "close": 34.65,
+      "date": "2026-12-16",
       "source": "TWSE 每日收盤行情 MI_INDEX",
       "name": "永豐金"
     },
     "2891": {
-      "close": 68.9,
-      "date": "2026-11-26",
+      "close": 54.6,
+      "date": "2026-12-16",
       "source": "TWSE 每日收盤行情 MI_INDEX",
       "name": "中信金"
     },
     "2892": {
-      "close": 36.65,
-      "date": "2026-11-26",
+      "close": 34.5,
+      "date": "2026-12-16",
       "source": "TWSE 每日收盤行情 MI_INDEX",
       "name": "第一金"
     },
     "5880": {
-      "close": 26.35,
-      "date": "2026-11-26",
+      "close": 24.8,
+      "date": "2026-12-16",
       "source": "TWSE 每日收盤行情 MI_INDEX",
       "name": "合庫金"
     }
@@ -92,79 +92,79 @@
     "2880": {
       "common_shares": 14056134739,
       "preferred_shares": 0,
-      "date": "2026-11-25",
+      "date": "2026-12-16",
       "source": "TWSE OpenAPI t187ap03_L（已發行普通股數）"
     },
     "2881": {
       "common_shares": 14007364952,
       "preferred_shares": 1599990000,
-      "date": "2026-11-25",
+      "date": "2026-12-16",
       "source": "TWSE OpenAPI t187ap03_L（已發行普通股數）"
     },
     "2882": {
       "common_shares": 14669210128,
       "preferred_shares": 1533300000,
-      "date": "2026-11-25",
+      "date": "2026-12-16",
       "source": "TWSE OpenAPI t187ap03_L（已發行普通股數）"
     },
     "2883": {
       "common_shares": 16974612475,
       "preferred_shares": 1582142374,
-      "date": "2026-11-25",
+      "date": "2026-12-16",
       "source": "TWSE OpenAPI t187ap03_L（已發行普通股數）"
     },
     "2884": {
       "common_shares": 17723510471,
       "preferred_shares": 0,
-      "date": "2026-11-25",
+      "date": "2026-12-16",
       "source": "TWSE OpenAPI t187ap03_L（已發行普通股數）"
     },
     "2885": {
       "common_shares": 13864395944,
       "preferred_shares": 0,
-      "date": "2026-11-25",
+      "date": "2026-12-16",
       "source": "TWSE OpenAPI t187ap03_L（已發行普通股數）"
     },
     "2886": {
       "common_shares": 14833378282,
       "preferred_shares": 0,
-      "date": "2026-11-25",
+      "date": "2026-12-16",
       "source": "TWSE OpenAPI t187ap03_L（已發行普通股數）"
     },
     "2887": {
       "common_shares": 25115061997,
       "preferred_shares": 4491088552,
-      "date": "2026-11-25",
+      "date": "2026-12-16",
       "source": "TWSE OpenAPI t187ap03_L（已發行普通股數）"
     },
     "2889": {
       "common_shares": 3665902186,
       "preferred_shares": 0,
-      "date": "2026-11-25",
+      "date": "2026-12-16",
       "source": "TWSE OpenAPI t187ap03_L（已發行普通股數）"
     },
     "2890": {
-      "common_shares": 14782168721,
+      "common_shares": 15422168721,
       "preferred_shares": 10000000,
-      "date": "2026-11-25",
+      "date": "2026-12-16",
       "source": "TWSE OpenAPI t187ap03_L（已發行普通股數）"
     },
     "2891": {
       "common_shares": 19675932806,
       "preferred_shares": 499990000,
-      "date": "2026-11-25",
+      "date": "2026-12-16",
       "source": "TWSE OpenAPI t187ap03_L（已發行普通股數）"
     },
     "2892": {
       "common_shares": 14379468650,
       "preferred_shares": 0,
-      "date": "2026-11-25",
+      "date": "2026-12-16",
       "source": "TWSE OpenAPI t187ap03_L（已發行普通股數）"
     },
     "5880": {
       "common_shares": 16072960337,
       "preferred_shares": 0,
-      "date": "2026-11-25",
+      "date": "2026-12-16",
       "source": "TWSE OpenAPI t187ap03_L（已發行普通股數）"
     }
   }
