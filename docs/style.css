@@ -1564,3 +1564,33 @@ body.pm-period #ctrl-history-download .btn-download { padding: 6px 12px; }
   text-underline-offset: 2px;
 }
 .site-footer .footer-link:hover { color: var(--primary); }
+
+/* ── 股利試算入口：可愛計算機圖示（Excel 按鈕右側） ───────── */
+.dv-calc-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 auto;
+  align-self: center;
+  margin-left: 4px;
+  line-height: 0;
+  border-radius: 10px;
+  transition: transform .15s ease;
+}
+.dv-calc-link:hover,
+.dv-calc-link:focus-visible { animation: dv-calc-wiggle .5s ease; }
+.dv-calc-link:focus-visible { outline: 2px solid var(--primary); outline-offset: 2px; }
+.dv-calc-link:active { transform: scale(.94); }
+@keyframes dv-calc-wiggle {
+  0%, 100% { transform: rotate(0) translateY(0); }
+  30% { transform: rotate(-8deg) translateY(-2px); }
+  60% { transform: rotate(6deg) translateY(-1px); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .dv-calc-link:hover, .dv-calc-link:focus-visible { animation: none; }
+}
+/* 手機：trends.css 把下載區設為兩欄 grid，這裡多加一欄給計算機，維持同一列 */
+@media (max-width: 640px) {
+  body .ctrl-group.ctrl-download { grid-template-columns: 1fr 1fr auto; align-items: center; }
+  .dv-calc-link { margin-left: 0; }
+}

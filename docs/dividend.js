@@ -80,7 +80,7 @@
     const sc = unitScale(c.unit);
     const h = c.holding_company || {};
     const month = Number((c.report_month || state.period || '').split('/')[1]) || 12;
-    const factor = 12 / month;
+    const factor = state.basis === 'ytd' ? 1 : 12 / month;   // YTD：不年化
     const ov = ovOf(c.code);
     const manual = state.basis === 'manual';
 
@@ -146,6 +146,14 @@
     return `<input class="dv-input ${cls}" type="text" inputmode="decimal" data-key="${esc(key)}" value="${esc(value ?? '')}" placeholder="${esc(placeholder ?? '')}" />`;
   }
 
+  // 獲利基準欄位名稱（依計算基準）
+  function baseLabel() {
+    const m = state.period ? Number(state.period.split('/')[1]) : null;
+    if (state.basis === 'manual') return '全年獲利（手動）';
+    if (state.basis === 'ytd') return `YTD 獲利（1–${m || '?'} 月）`;
+    return '全年獲利（年化）';
+  }
+
   function renderParams() {
     const pct = (k, label) => `<label class="dv-field dv-param"><span>${label}</span><span class="dv-pct">${input('param:' + k, state.paramRaw[k] ?? DEFAULTS[k], DEFAULTS[k], 'dv-num dv-small')}<em>%</em></span></label>`;
     $('dv-params').innerHTML = state.method === 'upstream'
@@ -155,6 +163,8 @@
     const f = m ? 12 / m : null;
     $('dv-hint').innerHTML = state.basis === 'annualized'
       ? `獲利基準＝${m ? `1–${m} 月累計 × 12 ÷ ${m}（× ${fmt(f, 2)}）` : '累計 × 12 ÷ 月數'}。以上比例為全體預設，可在各金控明細中個別覆寫。`
+      : state.basis === 'ytd'
+      ? `獲利基準＝${m ? `1–${m} 月` : '年初至今'}累計獲利，不年化（假設其餘月份不再獲利，為保守下限）。以上比例為全體預設，可在各金控明細中個別覆寫。`
       : `手動模式：獲利基準先帶入年化數字，${state.method === 'upstream' ? '展開明細後可逐一改寫子公司全年獲利' : '可直接在表格中改寫全年獲利'}（單位：億元）。清空即回到年化值。`;
   }
 
@@ -195,10 +205,10 @@
     const rows = computed.sort((a, b) => pos.get(a.code) - pos.get(b.code));
     $('dv-resort').hidden = state.order.join() === fresh.join();
     const manual = state.basis === 'manual';
-    const baseLabel = manual ? '全年獲利（手動）' : '全年獲利（年化）';
+    const baseLbl = baseLabel();
     const head = `<thead><tr>
       <th class="dv-l">金控</th>
-      <th>${baseLabel}<small>億元</small></th>
+      <th>${baseLbl}<small>億元</small></th>
       <th>可配發金額<small>億元</small></th>
       <th>流通股數<small>億股・TWSE</small></th>
       <th>隱含配發率<small>占加計FVOCI獲利</small></th>
@@ -229,7 +239,7 @@
     }).join('');
 
     $('dv-table').innerHTML = head + `<tbody>${body}</tbody>`;
-    $('dv-table-title').textContent = `各金控推估現金股利（${state.method === 'upstream' ? '子公司上繳' : '總配發率'}・${manual ? '手動基準' : '年化基準'}）`;
+    $('dv-table-title').textContent = `各金控推估現金股利（${state.method === 'upstream' ? '子公司上繳' : '總配發率'}・${manual ? '手動基準' : state.basis === 'ytd' ? 'YTD 基準' : '年化基準'}）`;
   }
 
   function renderDetail(r) {
@@ -250,13 +260,13 @@
       html += `<table class="dv-sub"><thead><tr>
           <th class="dv-l">子公司</th><th class="dv-l">類別</th>
           <th>1–${m} 月累計<small>億元</small></th><th>加計 FVOCI<small>億元</small></th>
-          <th>${manual ? '全年獲利（手動）' : '全年獲利（年化）'}<small>億元</small></th>
+          <th>${baseLabel()}<small>億元</small></th>
           <th>上繳比例</th><th>上繳金額<small>億元</small></th>
         </tr></thead><tbody>${rows}</tbody>
         <tfoot><tr><td class="dv-l" colspan="4">合計</td><td>${fmt(yi(r.base))}</td><td></td><td>${fmt(yi(r.distributable))}</td></tr></tfoot></table>`;
     } else {
       html += `<table class="dv-sub"><thead><tr>
-          <th class="dv-l">項目</th><th>1–${m} 月累計<small>億元</small></th><th>全年（年化）<small>億元</small></th>
+          <th class="dv-l">項目</th><th>1–${m} 月累計<small>億元</small></th><th>${state.basis === 'ytd' ? 'YTD（不年化）' : '全年（年化）'}<small>億元</small></th>
         </tr></thead><tbody>
           <tr><td class="dv-l">金控稅後淨利</td><td>${fmt(yi(r.hCum))}</td><td>${fmt(yi(r.hCum !== null ? r.hCum * r.factor : null))}</td></tr>
           <tr><td class="dv-l">加計 FVOCI 處分利益</td><td>${r.hFv !== null ? fmt(yi(r.hFv)) : '<span class="dv-muted">未揭露，以稅後淨利計</span>'}</td><td>${fmt(yi(r.hRefAnnual))}</td></tr>
@@ -269,7 +279,7 @@
         ${input(`shares:${r.code}`, ov.shares ?? '', (r.twseShares ?? r.autoShares) !== null ? fmt((r.twseShares ?? r.autoShares) / 100, 2) : '輸入', 'dv-num dv-small')}</label>
       <span class="dv-muted">${r.twseShares
         ? `TWSE 已發行普通股數 ${fmt(r.twseShares / 100, 2)} 億股${r.twseSharesDate ? `（${esc(r.twseSharesDate)}）` : ''}${r.twsePref ? `，另有特別股 ${fmt(r.twsePref / 1e8, 2)} 億股（不參與普通股配息，未計入）` : ''}`
-        : 'TWSE 股數尚無資料，暫以 EPS 反推'}；對照：累計淨利 ${fmt(yi(r.hCum))} 億 ÷ 累計 EPS ${fmt(r.eps, 2)} 元 ≈ ${fmt(r.autoShares !== null ? r.autoShares / 100 : null, 2)} 億股${r.twseShares && r.autoShares ? `（差 ${fmt((r.autoShares / r.twseShares - 1) * 100, 1)}%）` : ''}；年化 EPS（含 FVOCI）約 ${fmt(r.annualEps, 2)} 元</span>
+        : 'TWSE 股數尚無資料，暫以 EPS 反推'}；對照：累計淨利 ${fmt(yi(r.hCum))} 億 ÷ 累計 EPS ${fmt(r.eps, 2)} 元 ≈ ${fmt(r.autoShares !== null ? r.autoShares / 100 : null, 2)} 億股${r.twseShares && r.autoShares ? `（差 ${fmt((r.autoShares / r.twseShares - 1) * 100, 1)}%）` : ''}；${state.basis === 'ytd' ? 'YTD' : '年化'} EPS（含 FVOCI）約 ${fmt(r.annualEps, 2)} 元</span>
     </div>`;
     return `<div class="dv-detail-inner">${html}</div>`;
   }
@@ -335,7 +345,6 @@
     $('dv-basis').addEventListener('change', (e) => { state.basis = e.target.value; state.order = null; save(); render(); });
     $('dv-sort').addEventListener('change', (e) => { state.sort = e.target.value; state.order = null; save(); render(); });
     $('dv-resort').addEventListener('click', () => { state.order = null; render(); });
-    $('dv-period').addEventListener('change', (e) => loadPeriod(e.target.value));
     $('dv-reset').addEventListener('click', () => {
       state.paramRaw = {};
       delete state.ov[state.period];
@@ -357,8 +366,7 @@
     state.period = period;
     state.data = await getJSON(`data/${entry.file}`);
     state.order = null;
-    $('dv-period-badge').textContent = `${rocToAd(period)} 自結`;
-    try { history.replaceState(null, '', `?period=${rocToAd(period).replace('/', '-')}`); } catch (_) { /* ignore */ }
+    $('dv-period-badge').textContent = `依 ${rocToAd(period)} 自結累計`;
     render();
   }
 
@@ -378,12 +386,10 @@
       state.pricesMeta = p;
     } catch (_) { state.prices = {}; state.shares = {}; }
 
+    // 一律採最新公告月份（股利對應最近股價）；舊連結的 ?period= 參數忽略並自網址移除
     const months = (state.index.months || []).filter((m) => m.success_count > 0);
-    $('dv-period').innerHTML = months.map((m) => `<option value="${esc(m.period)}">${esc(rocToAd(m.period))}</option>`).join('');
-    const q = new URLSearchParams(location.search).get('period');
-    const wanted = q && /^\d{4}-\d{2}$/.test(q) ? `${String(+q.slice(0, 4) - 1911).padStart(3, '0')}/${q.slice(5)}` : null;
-    const start = months.find((m) => m.period === wanted) ? wanted : (state.index.latest || (months[0] && months[0].period));
-    $('dv-period').value = start;
+    const start = state.index.latest || (months[0] && months[0].period);
+    if (location.search) { try { history.replaceState(null, '', location.pathname); } catch (_) { /* ignore */ } }
     await loadPeriod(start);
   }
 
