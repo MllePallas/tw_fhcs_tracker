@@ -10,7 +10,7 @@
     "raw_source": "原始數據：公開資訊觀測站（MOPS）各金控月自結損益公告；市場概況：Yahoo Finance、TWSE"
   },
   "report_period": "115/11",
-  "last_updated": "2026-12-16T18:50:54.936668",
+  "last_updated": "2026-12-17T01:54:21.007113",
   "success_count": 13,
   "fail_count": 0,
   "companies": [
@@ -728,7 +728,7 @@
           "cumulative_profit_yoy_abs": 30980.0,
           "cumulative_profit_yoy_status": "normal",
           "cumulative_profit_yoy_reason": "2025/07/24 台新與新光金控合併；7 月為非完整合併月份",
-          "fvoci_not_found_count": 6
+          "fvoci_not_found_count": 7
         },
         {
           "name": "台新證券",
