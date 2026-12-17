@@ -230,7 +230,9 @@
         <td>${baseCell}</td>
         <td>${fmt(yi(r.distributable))}</td>
         <td>${fmt(r.shares !== null ? r.shares / 100 : null, 2)}${r.sharesSrc === 'manual' ? '<small class="dv-flag">手動</small>' : r.sharesSrc === 'implied' ? '<small class="dv-flag">EPS 反推</small>' : ''}</td>
-        <td>${r.implied !== null ? fmt(r.implied, 0) + '%' : '—'}</td>
+        <td>${r.implied === null ? '—' : r.implied > 100
+          ? `<span class="dv-warn" title="可配發金額超過金控本身獲利：子公司加總獲利高於金控合併獲利，差額來自母公司費用與利息、未列示子公司損益、持股比例與合併沖銷，上繳法未扣除，結果偏高">${fmt(r.implied, 0)}%<small>超過金控獲利</small></span>`
+          : fmt(r.implied, 0) + '%'}</td>
         <td class="dv-key">${fmt(r.dps, 2)}</td>
         <td class="dv-pricecell">${priceCell}</td>
         <td class="dv-key">${r.yld !== null ? fmt(r.yld, 2) + '%' : '—'}</td>
@@ -264,6 +266,11 @@
           <th>上繳比例</th><th>上繳金額<small>億元</small></th>
         </tr></thead><tbody>${rows}</tbody>
         <tfoot><tr><td class="dv-l" colspan="4">合計</td><td>${fmt(yi(r.base))}</td><td></td><td>${fmt(yi(r.distributable))}</td></tr></tfoot></table>`;
+      if (r.implied !== null && r.implied > 100) {
+        html += `<div class="dv-warn-box"><b>隱含配發率 ${fmt(r.implied, 0)}%，超過金控本身獲利。</b>
+          子公司合計 ${fmt(yi(r.base))} 億，高於金控（同基準）${fmt(yi(r.hRefAnnual))} 億，差額 ${fmt(yi(r.hRefAnnual - r.base))} 億。
+          差額可能來自母公司費用與利息、公告未列示子公司的損益、非 100% 持股與合併沖銷；上繳法未扣除這些項目，此金控的推估股利偏高，宜參考「金控總配發率」算法。</div>`;
+      }
     } else {
       html += `<table class="dv-sub"><thead><tr>
           <th class="dv-l">項目</th><th>1–${m} 月累計<small>億元</small></th><th>${state.basis === 'ytd' ? 'YTD（不年化）' : '全年（年化）'}<small>億元</small></th>
